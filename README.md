@@ -2,6 +2,11 @@
 
 Order dispatch and live tracking backend built with FastAPI.
 
+## Live URL
+https://tomato-live-9nmz.onrender.com
+
+API Docs: https://tomato-live-9nmz.onrender.com/docs
+
 ## Features
 - JWT authentication with admin, restaurant, customer and rider roles
 - Restaurant and menu management
